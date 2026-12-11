@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Matt McCormick&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1911, Total Commits  (last year) : 15905, Total PRs: 5727, Total Issues: 1191, Contributed to (last year): 87</desc>
+        <desc id="descId">Total Stars Earned: 1910, Total Commits  (last year) : 15922, Total PRs: 5727, Total Issues: 1191, Contributed to (last year): 87</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 2.582614159070095;
+        stroke-dashoffset: 2.5827538388175673;
       }
     }
   
